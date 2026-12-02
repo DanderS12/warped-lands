@@ -133,12 +133,54 @@ and the glitch arch (`02`). All three should read from **one server-driven conte
 - Events, jobs, seasonal stock and arch spawns are **data**, shipped without a client update.
 - A season is a config change plus art. That is what makes a live game affordable.
 
+## Hosting: website → app
+
+The planned path is **GitHub → Vercel → website → phone app**, and it mostly works — with one hard constraint that
+decides the architecture, so it is worth knowing now rather than at launch.
+
+### Vercel cannot host the game server
+
+Vercel is built for static sites and short-lived serverless functions. **It cannot hold a persistent WebSocket
+connection**, and this game is a permanent connection with 150 players on it. This is not a limitation to work
+around; it is the wrong tool for that half of the job.
+
+**The split that does work:**
+
+| Piece | Host | Notes |
+|---|---|---|
+| **Game client** (Vite build, static) | **Vercel** | Perfect fit. Free tier is fine to start, instant deploys from GitHub, preview URLs per branch |
+| **Game server** (Node + WebSocket) | Railway, Fly.io, Render, or a small VPS | Needs to stay running. Roughly one always-on process per world instance |
+| **Database** | Managed Postgres + Redis | Neon/Supabase and Upstash both have usable free tiers |
+| **Domain + TLS** | Any registrar | **WSS, not WS.** An HTTPS client cannot open an insecure socket |
+
+**Practical consequence:** the client needs a `VITE_SERVER_URL` config so preview deploys can point at a staging
+server and production at the real one. Build that in on day one — retrofitting it later touches every connection.
+
+### The path to an app
+
+Three steps, in order, and each one is optional until you want the next:
+
+1. **Website** — a Vercel deploy. Already the plan.
+2. **PWA** — add a manifest and a service worker and the site installs to a phone home screen with no store, no
+   review and no fee. For a social game this is the highest-value half-step and it costs an afternoon.
+3. **Store app** — wrap the same build with **Capacitor** (iOS + Android) once the game is worth putting in a store.
+   Capacitor exists precisely for this: one web codebase, real native shells, no rewrite.
+
+**Do not plan for a native rewrite.** The browser choice in this doc was made partly so that step 3 stays a wrapper
+rather than a second game.
+
+### Cost note
+
+Nothing here requires money to start. Vercel's free tier, a free-tier Postgres and Redis, and one small server is
+enough to run milestone 1 through milestone 5. The first real bill arrives when a world instance needs to stay up
+for real players, and by then it is one small server, not a fleet.
+
 ## Before any code
 
 Three prerequisites, in order:
 
-1. **Version control.** There is no git on this machine. Six documents of locked design decisions currently have
-   no history and no backup. Fix this before writing another line.
+1. ~~**Version control.**~~ **Done** — git installed, repo initialised on `main`, first commit made. Push to
+   GitHub when a remote exists.
 2. **A decision on art.** The concept art is 2D and gorgeous, and none of it is a 3D asset. Either we build the
    world from primitives and shaders first (fast, playable, and it will look like a design stand-in), or we
    commission models (slow, expensive, and blocks everything behind it). **Recommendation: primitives and
@@ -176,7 +218,7 @@ These are yours, not mine, and they change the shape of everything above:
 |---|---|
 | **Player count target** — 150 concurrent, or you and five friends? | 150 |
 | **Voice chat** — now, later, or never? | Later (year two) |
-| **Hosting and budget** — cloud, a VPS, or your own machine? | A single small VPS |
+| **Hosting and budget** — cloud, a VPS, or your own machine? | **Vercel for the client, one small always-on server for the game** (see *Hosting*) |
 | **Art** — primitives first, or commission 3D? | Primitives first |
 | **Moderation** — who answers a report? | Needs an answer before launch, not before milestone 5 |
 
