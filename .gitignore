@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# Duplicate of concepts/ (same 22 images) — kept on disk, not in history
+concepts.zip
+
+# Build/cache
+.vite/
+*.tsbuildinfo
