@@ -109,14 +109,16 @@ learnable from a person rather than a menu:
 
 | Family | Material | Learned from | Feel |
 |---|---|---|---|
-| **Gold** | Tempered gold-steel | **Hollis** (`04`) | Heavy, slow, defensive. Stands still and takes hits |
-| **Wood** | Forest wood and living crystal | **the forest** | Fast, ranged, fragile |
-| **Tide** | Coral and water | **Ondrej**, then the Sunken Court | Control and support. Pulls and holds rather than kills |
-| **Crystal** | Red crystal and lava glass | **the Crimson Keep** | High risk, high damage, short range |
+| **Wood** | Forest wood and living crystal | **The Hound's** | Fast, ranged, fragile |
+| **Tide** | Coral and water | **Sapphire's**, then the Sunken Court | Control and support. Pulls and holds rather than kills |
+| **Crystal** | Red crystal and lava glass | **The Crimson Keep** | High risk, high damage, short range |
+| **Gold** | Tempered gold-steel | **Midas's shop**, once it opens | Heavy, slow, defensive. Stands still and takes hits |
 
-**Why this shape:** a fighter who uses gold-steel is buying from Hollis, who needs gold, which the player brought
-back from a fight. The loop closes within the city's own cast. And a **Tide** fighter learned from the ferryman is
-the natural bridge into Sapphire's content in `07`.
+**Note the pattern:** each anchor shop teaches one weapon family, and the one that teaches gold is shut. In act one
+the city fights light, wet and sharp. The heavy family arrives with the king.
+
+**Why this shape:** a fighter who uses wood and crystal is buying and selling at the Hound's counter, and the Hound
+pays for what the wilds give up. The loop closes inside the city's own three shops.
 
 Each family: three skills, learned by use, same three-stage progression as trades.
 
@@ -126,9 +128,9 @@ This is the part that keeps the game a social game:
 
 | Combat drops | Goes to | Becomes |
 |---|---|---|
-| Common materials | **Sedge**, **Barrow** | Clothes and furniture players wear and show |
-| Precious metal and tainted gold | **Hollis**, **the Almoner**, **Appraising** | Jewellery, and the question of what the gold *is* |
-| Trophies, rare pieces | The **Oddments Stall**, events | The seasonal content |
+| Common materials | **The Hound's** buys them; **player shops** turn them into goods | Clothes and furniture players wear and show |
+| Precious metal and tainted gold | **Sapphire's**, and eventually `Appraising` | Jewellery, and the question of what the gold *is* |
+| Trophies, rare pieces | **Player shops** and events | The seasonal content, and somebody's front window |
 | Cleared ground | The **noticeboard** (`Z4`) | Jobs that no longer need fighting — the world stays changed |
 
 **Clearing an area should change it for everyone.** That is what makes combat social even when you are alone: what
@@ -136,21 +138,29 @@ you do out there is visible in here.
 
 ## 3. Trade skills
 
-Taught by the shopkeepers (`04-npcs-shops.md`). Unchanged from v0.1, with one addition: **trade skills are the
-demand side of combat.** A fighter needs an outfit, a repair, a buyer.
+**The three anchor shops teach the basics; players teach the rest** (`04-npcs-shops.md`). That one rule does a lot
+of work: it means a veteran player is genuinely valuable, and it stops an NPC from ever competing with the people
+the game is about.
 
-| Skill | Taught by | What it does | The social move |
+| Skill | Basics taught at | What it does | The social move |
 |---|---|---|---|
-| **Tailoring** | Mother Sedge | Makes and alters outfit pieces | Make something **for** another player |
-| **Dyeing** | Vesper | Recolours hair, cloth, skin, markings | Restyle someone, with consent, in public |
-| **Goldsmithing** | Hollis | Cuts, sets, melts, appraises | Judge what someone's jewellery is worth — and say it |
-| **Making** | Barrow | Furniture and room objects | Furnish someone else's room |
-| **Charting** | Edda Finch | Maps, waypoints, reveals fog | Share a map, or sell one that is slightly wrong |
-| **Keeping** | the Almoner | Storage, ledgers, exchange | Hold something for someone, and be trusted |
-| **Cooking** | Tibbs | Food, buffs, social props | Feed a table |
-| **Appraising** | Hollis, then Edda | Identifies tainted gold | Tell someone their money is cursed |
+| **Tailoring** | The Hound's | Makes and alters outfit pieces | Make something **for** another player |
+| **Cooking** | The Hound's | Food, buffs, social props | Feed a table |
+| **Making** | The Hound's | Furniture and room objects | Furnish someone else's room |
+| **Charting** | The Hound's | Maps, waypoints, reveals fog | Share a map, or sell one that is slightly wrong |
+| **Dyeing** | Sapphire's | Recolours hair, cloth, skin, markings | Restyle someone, with consent, in public |
+| **Goldsmithing** | Sapphire's | Cuts, sets, melts | Judge what someone's jewellery is worth — and say it |
+| **Appraising** | Midas's *(once it opens)* | Identifies tainted gold | Tell someone their money is cursed |
+| **Keeping** | Midas's *(once it opens)* | Storage, ledgers, exchange | Hold something for someone, and be trusted |
+
+**Note that Midas's shop holds two of the eight.** Appraising and Keeping — the skills of a treasury — are locked
+behind the plot. Until he wakes, nobody in the city can tell you what your gold actually is. That is a very good
+problem to have for two acts.
 
 **The rule that makes them good:** every one can be used **on a person**, not just on yourself.
+
+**The second rule:** every trade is a business waiting to happen. A player who reaches stage 2 of Dyeing does not
+just have a skill — they have a reason to lease one of the eight fronts.
 
 **The taint economy.** Gold carries a taint value, and some of it **is** the heir (`01-world.md`). With combat
 loot in the world, `Appraising` becomes a live question on every drop: *is this money, or is it her?* If that is
@@ -205,10 +215,9 @@ This is where `04`'s cast earns its keep, and each chain should cost the player 
 
 | Who | Wants | The catch |
 |---|---|---|
-| **Mother Sedge** | Cloth from a place that is dangerous now | She will not say why she needs it, and it was her idea |
-| **Hollis** | Gold from somewhere he will not name | He is paying for it out of the drawer |
+| **The Hound** | Something from a place he will not name | He is paying for it out of the drawer, and he is short |
 | **Iriel Vane** | Someone to look at the undercroft | She cannot ask publicly, and will deny asking |
-| **Edda Finch** | The desert, actually surveyed | She has never left the city, and it is her map |
+| **Sela** | Someone to take the list off her | She has been waiting her whole life for a stranger |
 | **the hermit** | A sample from the arch | He is too frightened to take it himself |
 | **Ondrej** | A passenger taken somewhere quietly | Where, he will not say |
 

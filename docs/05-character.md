@@ -129,15 +129,25 @@ as themselves. No further questions.
 
 Everything here is changeable later. Only the origin is fixed.
 
-| Layer | Options | Where it is bought or changed |
+| Layer | Options | Where it changes |
 |---|---|---|
 | **Build** | Height, silhouette, posture | Creation only (freely resettable) |
-| **Face** | Presets + light shaping | **The Dye House** |
-| **Skin** | Tones, and **markings** | **The Dye House** |
-| **Hair** | Shape, length, colour | **The Dye House** |
-| **Outfit** | Chest, legs, feet, outer | **Tallow & Thread** |
-| **Jewellery** | Rings, ears, neck | **Aurum & Ash** |
-| **Crowns** | Hairpieces, circlets | **Aurum & Ash**, and the story gives some |
+| **Face** | Presets + light shaping | **A player** with the Dyeing trade |
+| **Skin** | Tones, and **markings** | **A player** with the Dyeing trade |
+| **Hair** | Shape, length, colour | **A player** with the Dyeing trade |
+| **Outfit** | Chest, legs, feet, outer | **A player** with the Tailoring trade, or bought ready-made |
+| **Jewellery** | Rings, ears, neck | **A player** with the Goldsmithing trade |
+| **Crowns** | Hairpieces, circlets | Goldsmithing, and the story gives some |
+
+### Your face belongs to someone else
+
+Because the shops are player-run (`04-npcs-shops.md`), **changing your appearance is something another player does
+to you.** There is no NPC to visit and no menu to open — you find someone who can do it, and they do it, and it
+happens in front of whoever is standing there.
+
+That is the single best social mechanic this game has, and it costs nothing to build. It makes stylists into
+characters, it makes a haircut an event, and it means the Dye House has a *person* behind it — a player who is
+known for what they can do with someone's hair.
 
 **Markings deserve a note.** Sapphire's concept art has luminous crack-veins across her skin and neck
 (`01-world.md`), and the crystal courts carry the same fracturing language. Offering **fracture markings** — gold,
@@ -161,7 +171,8 @@ No level. No class icon. No health bar.
 ```
 
 - **Name**, and an optional earned **title** — nothing else.
-- **Pronouns are chosen at creation and changeable at any time**, at the Dye House, for free and without comment.
+- **Pronouns are chosen at creation and changeable at any time**, from anywhere, free and without comment —
+  **never behind another player's trade skill.** Nobody should need to find a stranger to be called what they are.
   A social game that gets this wrong loses players permanently, and it costs one dropdown.
 - Optional **status line** ("looking for a table", "new here") that players set themselves.
 
@@ -176,13 +187,17 @@ Not a level. Four tracks, and the game should be honest that the first is the ma
 
 | Track | What it is | Fed by |
 |---|---|---|
-| **Wardrobe** | What you own and wear | Shops, events, the Oddments Stall |
+| **Wardrobe** | What you own and wear | Player shops, the three anchors, events |
 | **Standing** | How the city treats you | NPC relationships, noticeboard work, events |
-| **Housing** | Your own room | Barrow, the House of Small Things |
+| **Housing** | Your own room | Player carpenters, and your own trade |
 | **Skill** | The one ability the origin gave you, and where it grows | `06-skills.md` |
 
 **Wardrobe is the real progression system in a social game** — it is what other players see, it is what they
-comment on, and it is what makes the Dye House the most-visited shop in Aurelhall. Design accordingly.
+comment on, and it is what makes the Dye House the most-visited service in Aurelhall. Design accordingly.
+
+**And it is a supply chain run by players.** Everything a character wears was made by another player, or bought
+from the Hound, or hauled up out of the deep by Sapphire's attendants. There is no wardrobe in this game that the
+city did not make.
 
 `06-skills.md` covers the skill track properly, including the Time-Lost's `Recall` and the Blood Heir's `Claim`.
 

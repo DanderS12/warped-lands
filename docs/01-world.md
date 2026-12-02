@@ -1,8 +1,7 @@
 ﻿# Warped Lands — World & Premise
 
-> v0.7 — **Cupid shot himself with his own arrow and fell in love with himself.** The curse was a move in a
-> larger game. The heir is **petrified alive in gold**, standing in the middle of the city. The Blood Heir's
-> descent is **parked** at the user's request.
+> v0.8 — **the economy is player-run.** Eight shopkeepers were **turned to gold** and players now lease their
+> storefronts. Three anchor shops remain: **Midas's**, **Sapphire's**, **the Hound's**.
 
 ## Given (the user's story)
 
@@ -34,6 +33,9 @@
 | **Enemies** | **Curse-warped creatures**, **things from the glitch arch**, and **Midas's forces**. PvP: not decided, assumed off. |
 | **Combat** | **Co-equal with the social game.** Origin skills never fight — see `06-skills.md`. |
 | **Missions** | **Story**, **noticeboard** and **NPC** missions. Group content: not decided. |
+| **The economy** | **Player-run.** The eight plaza storefronts are leased and stocked by players (`04-npcs-shops.md`). |
+| **The anchors** | Three shops stay in other hands: **Midas's** (shut until he wakes), **Sapphire's** (the docks), **the Hound's** (the shore). |
+| **The merchants** | The eight original shopkeepers were **turned to gold** — alive, aware, behind their own counters. |
 
 ## The hook — the player chooses their origin
 
@@ -173,6 +175,10 @@ She has been that way for two thousand years.
 | **Where** | Twice: the small gold statue in the Lower Terrace fountain, and the colossus above the sky temples |
 | **Who knows** | Sapphire, almost certainly. The city does not. |
 
+**She is not the only one.** The eight merchants of the plaza were turned to gold in the same moment
+(`04-npcs-shops.md`) — alive, aware, and standing behind their own counters for two thousand years. Aurea is the
+one the city put a fountain around. The others it just shopped past.
+
 What this does to the story:
 
 - **The throne is not a grief, it is a hostage.** Nobody is gone. She is *there* — in the middle of the city,
@@ -200,7 +206,7 @@ the ending (the balance must be repaid, not just Midas killed).
 
 | When | Event |
 |---|---|
-| Year 0 | **Cupid's potion.** Midas falls asleep. **The heir is turned to gold — alive.** The kingdom warps and the balance breaks. |
+| Year 0 | **Cupid's potion.** Midas falls asleep. **The heir and the eight merchants are turned to gold — alive.** The kingdom warps and the balance breaks. |
 | Years 1–2000 | **The Long Warp.** Survivors adapted. Gold became myth. Midas was forgotten as a person, remembered as a story — **by Sapphire's hand, deliberately.** She has held the gold city ever since. |
 | **Now** | The portal takes the player. **Midas wakes.** Evil, and expecting a golden kingdom that no longer exists. |
 

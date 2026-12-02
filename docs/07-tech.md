@@ -1,7 +1,7 @@
 # Warped Lands — Technology
 
-> v0.1 — the stack, the hard parts ranked, and the build order. Written against the repo as it stands: **Vite +
-> TypeScript + three.js**, with `src/main.ts` still the starter template.
+> v0.2 — adds the **player economy**: eight player-run shops, three anchors, and what it takes to hold other
+> players' property safely.
 
 ## The shape of the thing
 
@@ -121,9 +121,38 @@ silhouette bar and status, nothing numeric, which is also cheaper to render and 
 | Inventory, gold and its taint value | Postgres | On change, transactionally |
 | Standing with NPCs | Postgres | On change |
 | Housing | Postgres | On change, versioned so a bad placement cannot corrupt a room |
+| **Shop lease, stock and prices** | Postgres | **Transactionally, with the item ledger** — see *The player economy* |
 | World state (cleared areas, event history) | Redis + periodic Postgres snapshot | Continuous |
 
 **Save on change, not on a timer.** Losing a garment to a server restart is the fastest way to lose a player.
+
+## The player economy
+
+Added in v0.2: **eight player-run shops plus three anchors** (`04-npcs-shops.md`). This is the most demanding
+social system in the game, and it is not a shop UI — it is a small marketplace holding other players' property.
+
+| System | Why it is the hard part |
+|---|---|
+| **Leases** | Who holds a front, for how long, and what happens when rent is missed. **Rent is the only recurring charge in the game** and therefore the economy's money sink |
+| **Stock** | Items live in a shop, not a character. They must survive logout, crash and realm transfer |
+| **Pricing** | Per item, set by the owner. Never trusted from a client |
+| **Transactions** | **Atomic.** Item duplication is the bug that ends a player economy, and it is almost always caused by trusting a client's inventory |
+| **Inspection** | A customer must be able to see and understand what they are buying. No blind boxes in player shops |
+| **Staffing** | A shop is **only open when a player is standing in it** — owner or hired help. Deliberate, and see below |
+
+**Three rules that prevent most of the disasters:**
+
+1. **Item identity is global and server-issued.** Every item has one unique id for its whole life. Copying an id,
+   or accepting an id from a client, is how dupe bugs happen.
+2. **The server owns the ledger.** Stock counts, prices and sales are authoritative. The client renders and
+   requests; it never decides.
+3. **A shop with nobody in it is closed.** This is a design decision with a technical enforcement: no offline
+   automation, no passive income. It keeps the shops inside the social loop, and it means a shop's stock can be
+   stored server-side without ever needing to "run" while its owner is away.
+
+**Do not build trading between strangers as an afterthought.** A direct player-to-player trade window is where
+scams live; shop sales are safe by construction because the price is public and fixed by the seller. Prefer
+shops, and add direct trade later with a confirmation step if it turns out players want it.
 
 ## Live-ops as data
 
@@ -201,7 +230,7 @@ Each milestone is playable, and each one proves something the design depends on.
 | **4** | **Two players see each other move** | Netcode, interest management, presence |
 | **5** | **Proximity text chat** + speech bubbles | The social loop exists |
 | **6** | Character creation: the circle, the reflection, the name, **Sela reading it back** | The opening |
-| **7** | The eight shop UIs, openable but empty | The economy's shell |
+| **7** | **One player shop, end to end** — lease a front from the Steward, stock it, sell one thing, get paid | The whole economy in miniature. Get this right before eight of them |
 | **8** | The forest as one continuous streamed surface | Streaming |
 | **9** | **One enemy, one weapon, one fight** | Combat netcode |
 | **10** | The noticeboard with three real jobs | Missions, content feed |

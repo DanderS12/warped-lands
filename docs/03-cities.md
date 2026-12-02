@@ -57,6 +57,8 @@ lit up. Composition: the bridge straight ahead, the cathedral high and gold at t
 lake. Hold that shot. This is the moment the player decides the game is worth playing.
 
 - First NPC: **the Gatewarden**, who has been told to expect someone. (She does not know *how long* it has been.)
+- **The Hound's shop** — the last building before the road, and one of the three anchor shops. The only person in
+  the city who goes outside, and where every hunting party ends up. See `04-npcs-shops.md`.
 - A signpost: distances to the forest, the skull gate, and the desert.
 - One bench, facing the water, facing away from the city. Someone will sit there.
 
@@ -114,6 +116,10 @@ The balcony from `zVrDQEQu`: a gold throne-chair, a marble table, and the whole 
 Gold spires, the tallest thing in the world after the skull. The upper terrace is ceremonial, with the throne hall
 entered from it.
 
+**Midas's shop stands on this terrace**, beside the cathedral — the third anchor shop, and the only one that is
+shut. It opens when he wakes (`04-npcs-shops.md`), and what it sells when it does is the first thing the city
+learns about the king who came back.
+
 - **The throne hall** (`thq2jXpf`): gold, chandeliers, long dining tables, and **two emerald thrones** — Midas's,
   and **his child's**, empty beside it. The empty chair is not a memorial: **she is the statue in the fountain
   downstairs**, and this is the seat she was turned to gold for. Freeing her and walking her up to it is the
@@ -133,6 +139,9 @@ Do not hide it. Let the player see where the story ends on day one.
 Around the island's rim: moorings, a long line of waterfalls spilling off the terrace edge into the lake below, and
 boats. This is the route to the **Sunken Court** later — via water, not land.
 
+**Sapphire's shop stands here**, at the foot of the island, staffed by silent attendants from the deep and priced
+by the tide. It is the first place a player ever stands in front of her power without meeting her.
+
 ## Who runs Aurelhall
 
 **Sapphire**, Queen of the Deep — Midas's sister — rules this city. She has never been seen in it. She lives in
@@ -140,32 +149,49 @@ the Sunken Court, in the water beneath the island, and the gold city is administ
 
 What that gives the design, for free:
 
-- **Every authority NPC is a proxy.** The Gatewarden, the shopkeepers, the steward: none of them can answer for
-  the queen. "She decides that" is a legitimate answer to almost any question, and it is *true*.
+- **Every authority NPC is a proxy.** The Gatewarden, the steward, the two anchor shops: none of them can answer
+  for the queen. "She decides that" is a legitimate answer to almost any question, and it is *true*.
 - **The city runs on faith, not force.** Nothing here is fortified (`Z1`), no soldiers, no checkpoints. A city
   defended by nothing but the certainty that someone is minding it.
 - **The player can meet her without meaning to.** The route to the Sunken Court is water, off the docks (`Z9`).
   Going for a boat ride is how you end up in front of the queen.
 
-**Still needed:** the layer between her and the street. Someone must open the shops and light the lanterns. The
-recommendation is **a steward who has never met her** — appointed, replaced, and appointed again over two
-thousand years, each one inheriting the job and the silence. That is an NPC the writing can do a great deal with.
+**The layer between her and the street is the Steward — Iriel Vane** (`04-npcs-shops.md`). She holds the throne
+hall shut, the undercroft sealed, and now the keys to eight empty storefronts she has no use for. She has never met
+the queen, and the shops are hers to lease.
+
+**And the shops themselves are the players'.** There is no NPC merchant class in Aurelhall — the merchants are gold,
+and the counters belong to whoever leases them.
 
 ## Shop slots (fitted in step 4)
 
-Eight fronts around the plaza, named now, stocked later. **The people behind each counter are in
-`04-npcs-shops.md`** — this table is the real estate, that doc is the cast.
+Eight storefronts around the plaza steps. **All eight are player-owned and player-stocked** — this table is the real
+estate; `04-npcs-shops.md` is how they work.
 
-| Slot | Name | Sells |
+Each front still carries its original name on a worn sign, because **the person who ran it is still inside**, in
+gold. A player leases the shop *with the statue in it*.
+
+| Slot | The sign over the door | What it sold | Now |
+|---|---|---|---|
+| 1 | **The Tallow & Thread** | Clothes, outfit pieces | Player-run |
+| 2 | **Aurum & Ash** | Jewellery, accessories, crowns | Player-run |
+| 3 | **The Dye House** | Hair, colour, skin tones, makeup | Player-run |
+| 4 | **The House of Small Things** | Housing and furniture items | Player-run |
+| 5 | **The Cartographer** | Maps, travel, region unlocks | Player-run |
+| 6 | **The Almoner** | Bank, currency exchange, storage | Player-run |
+| 7 | **The Oven & Cup** | Food and drink — healing, buffs, social props | Player-run |
+| 8 | **The Oddments Stall** | Rotating stock, mystery boxes, seasonal goods | Player-run |
+
+### The three anchor shops
+
+Not on the plaza. These stay in other hands — the floor under the economy, and the only places a new player can
+learn a trade. Covered in full in `04-npcs-shops.md`.
+
+| Shop | Where | Sells |
 |---|---|---|
-| 1 | **The Tallow & Thread** | Clothes, outfit pieces |
-| 2 | **Aurum & Ash** | Jewellery, accessories, crowns |
-| 3 | **The Dye House** | Hair, colour, skin tones, makeup |
-| 4 | **The House of Small Things** | Housing and furniture items |
-| 5 | **The Cartographer** | Maps, travel, region unlocks |
-| 6 | **The Almoner** | Bank, currency exchange, storage |
-| 7 | **The Oven & Cup** | Food and drink — healing, buffs, and pure social props |
-| 8 | **The Oddments Stall** | Rotating stock, mystery boxes, seasonal goods |
+| **The Hound's** | `Z1` — the shore, last building before the road | The wilds: pelts, warped materials, gear, trophies |
+| **Sapphire's** | `Z9` — the docks, on the water | The deep: coral, crystal, tide-materials |
+| **Midas's** | `Z7` — the Upper Terrace, beside the cathedral | Royal goods — **shuttered until he wakes** |
 
 ## The first twenty minutes
 
